@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI 結果</title>
+</head>
+<body>
+    <h1>BMI 結果</h1>
+
+    {% if bmi %}
+        <p>您的 BMI 值為：<strong>{{ bmi }}</strong></p>
+        <p>健康狀態：<strong>{{ status }}</strong></p>
+    {% else %}
+        <p>{{ status }}</p>
+    {% endif %}
+
+    <a href="/">返回重新計算</a>
+</body>
+</html>
